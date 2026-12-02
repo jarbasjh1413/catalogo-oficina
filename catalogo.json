@@ -1,10 +1,10 @@
 {
-    "atualizado_em": "2026-12-02T14:30:13-03:00",
-    "atualizado_br": "02/12/2026 14:30:13",
+    "atualizado_em": "2026-12-02T15:00:13-03:00",
+    "atualizado_br": "02/12/2026 15:00:13",
     "origem": "site",
     "total": 153,
-    "disponiveis": 32,
-    "esgotados": 121,
+    "disponiveis": 31,
+    "esgotados": 122,
     "paginas_lidas": [
         {
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=1",
@@ -22,13 +22,13 @@
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=3",
             "http": 200,
             "erro": "",
-            "encontrados": 24
+            "encontrados": 23
         },
         {
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=4",
             "http": 200,
             "erro": "",
-            "encontrados": 22
+            "encontrados": 23
         },
         {
             "url": "https://www.oficinainformaticars.com.br/computadores?page=1",
@@ -147,15 +147,6 @@
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
         },
         {
-            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
-            "categoria": "notebooks",
-            "preco_pix": "3.000,00",
-            "preco_num": 3000,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
-        },
-        {
             "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - INTEL UHD 620 - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
             "categoria": "notebooks",
             "preco_pix": "3.000,00",
@@ -163,6 +154,15 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-1"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
+            "categoria": "notebooks",
+            "preco_pix": "3.000,00",
+            "preco_num": 3000,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - INTEL UHD 620 - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
@@ -208,15 +208,6 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-hp-probook-440-g3-i7-6th-8gb-ram-240gb-ssd-sata-tela-14-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO ASUS VIVOBOOK GO 15 E1504 - I3 N305 - INTEL UHD - 8GB RAM - 256GB SSD NVME - TELA 15.6 FHD",
-            "categoria": "notebooks",
-            "preco_pix": "2.490,00",
-            "preco_num": 2490,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-asus-vivobook-go-15-e1504-i3-n305-intel-uhd-8gb-ram-256gb-ssd-nvme-tela-156-fhd"
         },
         {
             "nome": "PC GAMER SEMINOVO OFICINA - I5 9TH - GTX 1050 TI 4GB - 16GB RAM - 240GB SSD SATA + 1TB HD",
@@ -982,6 +973,15 @@
             "parcela_12x": null,
             "esgotado": true,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-samsung-book-celeron-6305-8gb-ram-120gb-ssd-sata-tela-156-fhd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO ACER TRAVELMATE SPIN B118 - CELERON N3450 - 4GB RAM - 240GB SSD SATA + 32GB EMMC - TELA 11.6 FHD TOUCH",
+            "categoria": "notebooks",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-travelmate-spin-b118-celeron-n3450-4gb-ram-240gb-ssd-sata-32gb-emmc-tela-116-fhd-touch"
         },
         {
             "nome": "MONITOR FMAXX MW21V – 21,5″ LED IPS FULL HD – 60/75 Hz – HDMI e VGA – Bivolt",
