@@ -1,6 +1,6 @@
 {
-    "atualizado_em": "2026-12-03T18:00:13-03:00",
-    "atualizado_br": "03/12/2026 18:00:13",
+    "atualizado_em": "2026-12-03T18:30:15-03:00",
+    "atualizado_br": "03/12/2026 18:30:15",
     "origem": "site",
     "total": 153,
     "disponiveis": 32,
@@ -91,15 +91,6 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-3410-i7-10th-16gb-ram-240gb-ssd-sata-tela-14-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO ACER ASPIRE GO 15 - INTEL CORE 5 120U - 16GB RAM - 256GB SSD NVME - TELA FHD 16:10",
-            "categoria": "notebooks",
-            "preco_pix": "3.800,00",
-            "preco_num": 3800,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-aspire-go-15-intel-core-5-120u-8gb-ram-256gb-ssd-nvme-tela-fhd-1610"
         },
         {
             "nome": "NOTEBOOK SEMINOVO LENOVO THINKPAD T495 - RYZEN 5 PRO 3500U - RADEON VEGA 8 2GB - 24GB RAM - 256GB SSD NVME - TELA 14 FHD",
@@ -235,6 +226,15 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/pc-gamer-seminovo-oficina-i5-9th-gtx-1050-ti-4gb-16gb-ram-240gb-ssd-sata-1tb-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 3450 - I3 5TH - INTEL HD 4400 - 8GB RAM - 240GB SSD SATA - TELA 14 HD",
+            "categoria": "notebooks",
+            "preco_pix": "1.790,00",
+            "preco_num": 1790,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-3450-i3-5th-intel-hd-4400-8gb-ram-240gb-ssd-sata-tela-14-hd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO ASUS VIVOBOOK E410M - CELERON N4020 - 4GB RAM - 128GB SSD SATA - TELA 14 HD",
