@@ -1,6 +1,6 @@
 {
-    "atualizado_em": "2026-12-09T17:30:14-03:00",
-    "atualizado_br": "09/12/2026 17:30:14",
+    "atualizado_em": "2026-12-09T18:00:15-03:00",
+    "atualizado_br": "09/12/2026 18:00:15",
     "origem": "site",
     "total": 153,
     "disponiveis": 33,
@@ -66,15 +66,6 @@
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-asus-vivobook-15-x513-i7-11th-intel-iris-xe-16gb-ram-512gb-ssd-nvme-tela-156-fhd"
         },
         {
-            "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 15 3520 - I5 12TH - INTEL IRIS XE - 16GB RAM - 512GB SSD NVME - TELA 15.6 FHD 120HZ",
-            "categoria": "notebooks",
-            "preco_pix": "3.999,00",
-            "preco_num": 3999,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-15-3520-i5-12th-intel-iris-xe-16gb-ram-1tb-ssd-nvme-tela-156-fhd-120hz"
-        },
-        {
             "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - INTEL UHD 620 - 16GB RAM - 256GB SSD NVME - TELA 14 FHD",
             "categoria": "notebooks",
             "preco_pix": "3.990,00",
@@ -100,6 +91,15 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-15-5502-i7-11th-mx350-2gb-8gb-ram-512gb-ssd-nvme-tela-156-fhd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 15 3520 - I5 12TH - IRIS XE - 16GB RAM - 240GB SSD SATA - TELA 15.6 FHD",
+            "categoria": "notebooks",
+            "preco_pix": "3.399,00",
+            "preco_num": 3399,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-15-3520-i5-12th-iris-xe-16gb-ram-240gb-ssd-sata-tela-156-fhd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - INTEL UHD 620 - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
