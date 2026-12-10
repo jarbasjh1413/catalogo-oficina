@@ -1,10 +1,10 @@
 {
-    "atualizado_em": "2026-12-10T14:00:14-03:00",
-    "atualizado_br": "10/12/2026 14:00:14",
+    "atualizado_em": "2026-12-10T14:30:13-03:00",
+    "atualizado_br": "10/12/2026 14:30:13",
     "origem": "site",
     "total": 153,
-    "disponiveis": 31,
-    "esgotados": 122,
+    "disponiveis": 30,
+    "esgotados": 123,
     "paginas_lidas": [
         {
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=1",
@@ -226,15 +226,6 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-aspire-3-a315-23-ryzen-3-3250u-radeon-graphics-8gb-ram-240gb-ssd-sata-tela-156-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 15 5566 - I3 6TH - INTEL HD 520 - 8GB RAM - 120GB SSD SATA - TELA 15.6 HD",
-            "categoria": "notebooks",
-            "preco_pix": "1.920,00",
-            "preco_num": 1920,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-15-5566-i3-6th-intel-hd-520-8gb-ram-120gb-ssd-sata-tela-156-hd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO LENOVO IDEAPAD S145-15IGM - CELERON N4020 - INTEL UHD 600 - 8GB RAM - 120GB SSD SATA - TELA 15.6 HD",
@@ -973,6 +964,15 @@
             "parcela_12x": null,
             "esgotado": true,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-lenovo-ideapad-310-i3-6th-8gb-ram-240gb-ssd-sata-tela-14-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO ACER ASPIRE A315-33 - CELERON N3060 - 8GB RAM - 128GB SSD SATA - TELA 15.6 HD",
+            "categoria": "notebooks",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-aspire-a315-33-celeron-n3060-8gb-ram-128gb-ssd-sata-tela-156-hd"
         },
         {
             "nome": "MONITOR FMAXX MW21V – 21,5″ LED IPS FULL HD – 60/75 Hz – HDMI e VGA – Bivolt",
