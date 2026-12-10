@@ -1,22 +1,22 @@
 {
-    "atualizado_em": "2026-12-10T20:00:12-03:00",
-    "atualizado_br": "10/12/2026 20:00:12",
+    "atualizado_em": "2026-12-10T20:30:14-03:00",
+    "atualizado_br": "10/12/2026 20:30:14",
     "origem": "site",
     "total": 153,
-    "disponiveis": 28,
-    "esgotados": 125,
+    "disponiveis": 35,
+    "esgotados": 118,
     "paginas_lidas": [
         {
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=1",
             "http": 200,
             "erro": "",
-            "encontrados": 23
+            "encontrados": 24
         },
         {
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=2",
             "http": 200,
             "erro": "",
-            "encontrados": 24
+            "encontrados": 23
         },
         {
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=3",
@@ -56,6 +56,24 @@
         }
     ],
     "produtos": [
+        {
+            "nome": "NOTEBOOK GAMER SEMINOVO LENOVO IDEAPAD GAMING 3 15IMH05 - I7 10TH - GTX 1650 4GB - 16GB RAM - 512GB SSD NVME - TELA 15.6",
+            "categoria": "notebooks",
+            "preco_pix": "4.890,00",
+            "preco_num": 4890,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-gamer-seminovo-lenovo-ideapad-gaming-3-15imh05-i7-10th-gtx-1650-4gb-16gb-ram-512gb-ssd-nvme-tela-156"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 15 3530 - I5 13TH - INTEL IRIS XE - 32GB RAM - 512GB SSD NVME - TELA 15.6 FHD 120HZ",
+            "categoria": "notebooks",
+            "preco_pix": "4.290,00",
+            "preco_num": 4290,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-15-3530-i5-13th-intel-iris-xe-32gb-ram-512gb-ssd-nvme-tela-156-fhd-120hz"
+        },
         {
             "nome": "NOTEBOOK SEMINOVO ASUS VIVOBOOK 15 X513 - I7 11TH - INTEL IRIS XE - 16GB RAM - 512GB SSD NVME - TELA 15.6 FHD",
             "categoria": "notebooks",
@@ -108,7 +126,7 @@
             "preco_num": 3000,
             "parcela_12x": null,
             "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-1"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
@@ -126,7 +144,7 @@
             "preco_num": 3000,
             "parcela_12x": null,
             "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-1"
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL VOSTRO 3401 - I5 10TH - 16GB RAM - 256GB SSD NVME - TELA 14 HD",
@@ -136,6 +154,15 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-vostro-3401-i5-10th-16gb-ram-256gb-ssd-nvme-tela-14-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 3540 - I5 12TH - INTEL IRIS XE - 16GB RAM - 512GB SSD NVME - TELA 15.6 FHD",
+            "categoria": "notebooks",
+            "preco_pix": "2.990,00",
+            "preco_num": 2990,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-3540-i5-12th-intel-iris-xe-16gb-ram-512gb-ssd-nvme-tela-156-fhd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO HP ELITEBOOK 840 G7 - I5 10TH - INTEL UHD - 16GB RAM - 256GB SSD NVME - TELA 14 FHD",
@@ -201,6 +228,33 @@
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-aspire-5-a515-54-i5-10th-intel-uhd-8gb-ram-256gb-ssd-nvme-tela-156-fhd"
         },
         {
+            "nome": "NOTEBOOK SEMINOVO AUDISAT X105 - I5 10TH - INTEL UHD - 16GB RAM - 512GB SSD NVME - TELA 15.6 FHD",
+            "categoria": "notebooks",
+            "preco_pix": "2.490,00",
+            "preco_num": 2490,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-audisat-x105-i5-10th-intel-uhd-16gb-ram-512gb-ssd-nvme-tela-156-fhd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL VOSTRO 5481 - I7 8TH - GEFORCE MX130 2GB - 16GB RAM - 256GB SSD SATA - TELA 14 FHD",
+            "categoria": "notebooks",
+            "preco_pix": "2.450,00",
+            "preco_num": 2450,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-vostro-5481-i7-8th-geforce-mx130-2gb-16gb-ram-256gb-ssd-sata-tela-14-fhd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 14 5468 - I5 7TH - INTEL HD 620 - 8GB RAM - 240GB SSD SATA - TELA 14 HD",
+            "categoria": "notebooks",
+            "preco_pix": "2.390,00",
+            "preco_num": 2390,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-14-5468-i5-7th-intel-hd-620-8gb-ram-240gb-ssd-sata-tela-14-hd"
+        },
+        {
             "nome": "PC GAMER SEMINOVO OFICINA - I5 9TH - GTX 1050 TI 4GB - 16GB RAM - 240GB SSD SATA + 1TB HD",
             "categoria": "computadores",
             "preco_pix": "2.200,00",
@@ -208,6 +262,15 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/pc-gamer-seminovo-oficina-i5-9th-gtx-1050-ti-4gb-16gb-ram-240gb-ssd-sata-1tb-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 15 5552 - PENTIUM N3710 - INTEL HD 405 - 8GB RAM - 240GB SSD SATA - TELA 15.6 HD",
+            "categoria": "notebooks",
+            "preco_pix": "1.950,00",
+            "preco_num": 1950,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-15-5552-pentium-n3710-intel-hd-405-8gb-ram-240gb-ssd-sata-tela-156-hd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO LENOVO IDEAPAD S145-15IGM - CELERON N4020 - INTEL UHD 600 - 8GB RAM - 120GB SSD SATA - TELA 15.6 HD",
@@ -910,69 +973,6 @@
             "parcela_12x": null,
             "esgotado": true,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-travelmate-celeron-n3450-4gb-ram-62gb-emmc-tela-133-fhd-touch"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO ACER TRAVELMATE SPIN B - CELERON N3450 - 4GB RAM - 120GB SSD SATA & 32GB EMMC - TELA 11.6″ TOUCH",
-            "categoria": "notebooks",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-travelmate-spin-b-celeron-n3450-4gb-ram-120gb-ssd-sata-32gb-emmc-tela-116-touch"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO SAMSUNG 350XBE - CELERON - 8GB RAM - 256GB SSD SATA - TELA 15.6″ HD",
-            "categoria": "notebooks",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-samsung-350xbe-celeron-8gb-ram-256gb-ssd-sata-tela-156-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO LENOVO IDEAPAD 1 - CELERON N4500 - 4GB RAM - 128GB eMMC - TELA 15.6 FHD",
-            "categoria": "notebooks",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-lenovo-ideapad-1-celeron-n4500-4gb-ram-128gb-emmc-tela-156-fhd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO LENOVO IDEAPAD 310 - I3 6TH - 8GB RAM - 240GB SSD SATA - TELA 14 HD",
-            "categoria": "notebooks",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-lenovo-ideapad-310-i3-6th-8gb-ram-240gb-ssd-sata-tela-14-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO ACER ASPIRE A315-33 - CELERON N3060 - 8GB RAM - 128GB SSD SATA - TELA 15.6 HD",
-            "categoria": "notebooks",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-aspire-a315-33-celeron-n3060-8gb-ram-128gb-ssd-sata-tela-156-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO LENOVO IDEAPAD 320 - CELERON - 4GB RAM - 256GB SSD SATA - TELA 15.6 HD",
-            "categoria": "notebooks",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-lenovo-ideapad-320-celeron-4gb-ram-256gb-ssd-sata-tela-156-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO SAMSUNG BOOK - CELERON 6305 - 8GB RAM - 120GB SSD SATA - TELA 15.6 FHD",
-            "categoria": "notebooks",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-samsung-book-celeron-6305-8gb-ram-120gb-ssd-sata-tela-156-fhd"
         },
         {
             "nome": "MONITOR FMAXX MW21V – 21,5″ LED IPS FULL HD – 60/75 Hz – HDMI e VGA – Bivolt",
