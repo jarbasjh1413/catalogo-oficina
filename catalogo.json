@@ -1,10 +1,10 @@
 {
-    "atualizado_em": "2026-12-10T20:30:14-03:00",
-    "atualizado_br": "10/12/2026 20:30:14",
+    "atualizado_em": "2026-12-10T21:00:13-03:00",
+    "atualizado_br": "10/12/2026 21:00:13",
     "origem": "site",
     "total": 153,
-    "disponiveis": 35,
-    "esgotados": 118,
+    "disponiveis": 34,
+    "esgotados": 119,
     "paginas_lidas": [
         {
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=1",
@@ -280,15 +280,6 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-lenovo-ideapad-s145-15igm-celeron-n4020-intel-uhd-600-8gb-ram-120gb-ssd-sata-tela-156-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO ACER ASPIRE E5-571 - I3 4TH - INTEL HD 4400 - 8GB RAM - 128GB SSD SATA - TELA 15.6 HD - DVD",
-            "categoria": "notebooks",
-            "preco_pix": "1.699,00",
-            "preco_num": 1699,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-aspire-e5-571-i3-4th-intel-hd-4400-8gb-ram-128gb-ssd-sata-tela-156-hd-dvd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO ASUS VIVOBOOK E410M - CELERON N4020 - 4GB RAM - 128GB SSD SATA - TELA 14 HD",
@@ -973,6 +964,15 @@
             "parcela_12x": null,
             "esgotado": true,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-travelmate-celeron-n3450-4gb-ram-62gb-emmc-tela-133-fhd-touch"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO ACER TRAVELMATE SPIN B - CELERON N3450 - 4GB RAM - 120GB SSD SATA & 32GB EMMC - TELA 11.6″ TOUCH",
+            "categoria": "notebooks",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-travelmate-spin-b-celeron-n3450-4gb-ram-120gb-ssd-sata-32gb-emmc-tela-116-touch"
         },
         {
             "nome": "MONITOR FMAXX MW21V – 21,5″ LED IPS FULL HD – 60/75 Hz – HDMI e VGA – Bivolt",
