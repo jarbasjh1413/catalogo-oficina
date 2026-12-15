@@ -1,9 +1,9 @@
 {
-    "atualizado_em": "2026-12-15T16:00:15-03:00",
-    "atualizado_br": "15/12/2026 16:00:15",
+    "atualizado_em": "2026-12-15T16:30:14-03:00",
+    "atualizado_br": "15/12/2026 16:30:14",
     "origem": "site",
-    "total": 152,
-    "disponiveis": 34,
+    "total": 153,
+    "disponiveis": 35,
     "esgotados": 118,
     "paginas_lidas": [
         {
@@ -75,6 +75,15 @@
             "link": "https://www.oficinainformaticars.com.br/notebook-gamer-seminovo-lenovo-ideapad-gaming-3-15imh05-i7-10th-gtx-1650-4gb-16gb-ram-512gb-ssd-nvme-tela-156"
         },
         {
+            "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 15 3530 - I5 13TH - INTEL IRIS XE - 32GB RAM - 512GB SSD NVME - TELA 15.6 FHD 120HZ",
+            "categoria": "notebooks",
+            "preco_pix": "4.290,00",
+            "preco_num": 4290,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-15-3530-i5-13th-intel-iris-xe-32gb-ram-512gb-ssd-nvme-tela-156-fhd-120hz"
+        },
+        {
             "nome": "NOTEBOOK SEMINOVO ASUS VIVOBOOK 15 X513 - I7 11TH - INTEL IRIS XE - 16GB RAM - 512GB SSD NVME - TELA 15.6 FHD",
             "categoria": "notebooks",
             "preco_pix": "3.999,00",
@@ -126,7 +135,7 @@
             "preco_num": 3000,
             "parcela_12x": null,
             "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-1"
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
@@ -144,7 +153,7 @@
             "preco_num": 3000,
             "parcela_12x": null,
             "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-1"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL VOSTRO 15 3510 - I5 10TH - INTEL UHD - 16GB RAM - 256GB SSD NVME - TELA 15.6 FHD",
