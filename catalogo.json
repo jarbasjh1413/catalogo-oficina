@@ -1,10 +1,10 @@
 {
-    "atualizado_em": "2026-12-15T15:30:13-03:00",
-    "atualizado_br": "15/12/2026 15:30:13",
+    "atualizado_em": "2026-12-15T16:00:15-03:00",
+    "atualizado_br": "15/12/2026 16:00:15",
     "origem": "site",
-    "total": 153,
+    "total": 152,
     "disponiveis": 34,
-    "esgotados": 119,
+    "esgotados": 118,
     "paginas_lidas": [
         {
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=1",
@@ -75,15 +75,6 @@
             "link": "https://www.oficinainformaticars.com.br/notebook-gamer-seminovo-lenovo-ideapad-gaming-3-15imh05-i7-10th-gtx-1650-4gb-16gb-ram-512gb-ssd-nvme-tela-156"
         },
         {
-            "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 15 3530 - I5 13TH - INTEL IRIS XE - 32GB RAM - 512GB SSD NVME - TELA 15.6 FHD 120HZ",
-            "categoria": "notebooks",
-            "preco_pix": "4.290,00",
-            "preco_num": 4290,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-15-3530-i5-13th-intel-iris-xe-32gb-ram-512gb-ssd-nvme-tela-156-fhd-120hz"
-        },
-        {
             "nome": "NOTEBOOK SEMINOVO ASUS VIVOBOOK 15 X513 - I7 11TH - INTEL IRIS XE - 16GB RAM - 512GB SSD NVME - TELA 15.6 FHD",
             "categoria": "notebooks",
             "preco_pix": "3.999,00",
@@ -100,6 +91,15 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-3410-i7-10th-16gb-ram-240gb-ssd-sata-tela-14-hd"
+        },
+        {
+            "nome": "NOTEBOOK DELL XPS 13 9300 - I7 10TH - IRIS PLUS - 16GB RAM - 256GB SSD M.2 SATA - TELA 13.3 FHD",
+            "categoria": "notebooks",
+            "preco_pix": "3.799,00",
+            "preco_num": 3799,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-dell-xps-13-9300-i7-10th-iris-plus-16gb-ram-256gb-ssd-m2-sata-tela-133-fhd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 15 3520 - I5 12TH - IRIS XE - 16GB RAM - 240GB SSD SATA - TELA 15.6 FHD",
@@ -957,15 +957,6 @@
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-travelmate-celeron-n3450-4gb-ram-31gb-emmc-tela-133-fhd-touchscreen"
         },
         {
-            "nome": "NOTEBOOK SEMINOVO ACER TRAVELMATE - CELERON N3450 - 4GB RAM - 62GB EMMC - TELA 13.3 FHD TOUCH",
-            "categoria": "notebooks",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-travelmate-celeron-n3450-4gb-ram-62gb-emmc-tela-133-fhd-touch"
-        },
-        {
             "nome": "MONITOR FMAXX MW21V – 21,5″ LED IPS FULL HD – 60/75 Hz – HDMI e VGA – Bivolt",
             "categoria": "computadores",
             "preco_pix": null,
@@ -1092,6 +1083,15 @@
             "link": "https://www.oficinainformaticars.com.br/pc-seminovo-oficina-informatica-intel-core-i5-3470-16gb-ram-120gb-ssd-sata-fonte-200w"
         },
         {
+            "nome": "DESKTOP SEMINOVO LENOVO THINKCENTRE M93 TINY - I3 4TH - INTEL HD 4400 - 8GB RAM - 128GB SSD SATA",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-lenovo-thinkcentre-m93-tiny-i3-4th-intel-hd-4400-8gb-ram-128gb-ssd-sata"
+        },
+        {
             "nome": "DESKTOP SEMINOVO DELL OPTIPLEX 3440 – I5 6TH – 8GB RAM – 240GB SSD SATA",
             "categoria": "computadores",
             "preco_pix": null,
@@ -1126,15 +1126,6 @@
             "parcela_12x": null,
             "esgotado": true,
             "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-dell-optiplex-3440-i5-6th-8gb-ram-240gb-ssd-sata-3"
-        },
-        {
-            "nome": "DESKTOP SEMINOVO LENOVO THINKCENTRE M93 TINY - I3 4TH - INTEL HD 4400 - 8GB RAM - 128GB SSD SATA",
-            "categoria": "computadores",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-lenovo-thinkcentre-m93-tiny-i3-4th-intel-hd-4400-8gb-ram-128gb-ssd-sata"
         },
         {
             "nome": "DESKTOP HP PRODESK 405 G6 - RZ3 PRO 4TH - RADEON - 8GB RAM - 256GB SSD NVME",
