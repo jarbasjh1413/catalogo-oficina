@@ -1,16 +1,16 @@
 {
-    "atualizado_em": "2026-12-17T18:30:14-03:00",
-    "atualizado_br": "17/12/2026 18:30:14",
+    "atualizado_em": "2026-12-17T19:01:40-03:00",
+    "atualizado_br": "17/12/2026 19:01:40",
     "origem": "site",
-    "total": 153,
-    "disponiveis": 36,
-    "esgotados": 117,
+    "total": 115,
+    "disponiveis": 4,
+    "esgotados": 111,
     "paginas_lidas": [
         {
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=1",
-            "http": 200,
-            "erro": "",
-            "encontrados": 24
+            "http": 0,
+            "erro": "Operation timed out after 30001 milliseconds with 0 bytes received",
+            "encontrados": 0
         },
         {
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=2",
@@ -44,15 +44,15 @@
         },
         {
             "url": "https://www.oficinainformaticars.com.br/monitor",
-            "http": 200,
-            "erro": "",
-            "encontrados": 7
+            "http": 0,
+            "erro": "Operation timed out after 30001 milliseconds with 0 bytes received",
+            "encontrados": 0
         },
         {
             "url": "https://www.oficinainformaticars.com.br/mouse-e-teclados",
-            "http": 200,
-            "erro": "",
-            "encontrados": 11
+            "http": 0,
+            "erro": "Operation timed out after 30001 milliseconds with 0 bytes received",
+            "encontrados": 0
         }
     ],
     "produtos": [
@@ -84,222 +84,6 @@
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-15-3530-i5-13th-intel-iris-xe-32gb-ram-512gb-ssd-nvme-tela-156-fhd-120hz"
         },
         {
-            "nome": "NOTEBOOK SEMINOVO ASUS VIVOBOOK 15 X513 - I7 11TH - INTEL IRIS XE - 16GB RAM - 512GB SSD NVME - TELA 15.6 FHD",
-            "categoria": "notebooks",
-            "preco_pix": "3.999,00",
-            "preco_num": 3999,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-asus-vivobook-15-x513-i7-11th-intel-iris-xe-16gb-ram-512gb-ssd-nvme-tela-156-fhd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 3410 - I7 10TH - 16GB RAM - 240GB SSD SATA - TELA 14 HD",
-            "categoria": "notebooks",
-            "preco_pix": "3.820,00",
-            "preco_num": 3820,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-3410-i7-10th-16gb-ram-240gb-ssd-sata-tela-14-hd"
-        },
-        {
-            "nome": "NOTEBOOK DELL XPS 13 9300 - I7 10TH - IRIS PLUS - 16GB RAM - 256GB SSD M.2 SATA - TELA 13.3 FHD",
-            "categoria": "notebooks",
-            "preco_pix": "3.799,00",
-            "preco_num": 3799,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-dell-xps-13-9300-i7-10th-iris-plus-16gb-ram-256gb-ssd-m2-sata-tela-133-fhd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - INTEL UHD 620 - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
-            "categoria": "notebooks",
-            "preco_pix": "3.000,00",
-            "preco_num": 3000,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - INTEL UHD 620 - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
-            "categoria": "notebooks",
-            "preco_pix": "3.000,00",
-            "preco_num": 3000,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-1"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO DELL VOSTRO 15 3510 - I5 10TH - INTEL UHD - 16GB RAM - 256GB SSD NVME - TELA 15.6 FHD",
-            "categoria": "notebooks",
-            "preco_pix": "2.999,00",
-            "preco_num": 2999,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-vostro-15-3510-i5-10th-intel-uhd-16gb-ram-256gb-ssd-nvme-tela-156-fhd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO DELL VOSTRO 3401 - I5 10TH - 16GB RAM - 256GB SSD NVME - TELA 14 HD",
-            "categoria": "notebooks",
-            "preco_pix": "2.990,00",
-            "preco_num": 2990,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-vostro-3401-i5-10th-16gb-ram-256gb-ssd-nvme-tela-14-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - INTEL UHD 620 - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
-            "categoria": "notebooks",
-            "preco_pix": "2.799,00",
-            "preco_num": 2799,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-2"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO HP 240 G8 - I5 10TH - INTEL UHD - 8GB RAM - 256GB SSD NVME - TELA 14 HD",
-            "categoria": "notebooks",
-            "preco_pix": "2.790,00",
-            "preco_num": 2790,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-hp-240-g8-i5-10th-intel-uhd-8gb-ram-256gb-ssd-nvme-tela-14-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO LENOVO THINKPAD E14 - I5 10TH - INTEL UHD - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
-            "categoria": "notebooks",
-            "preco_pix": "2.770,00",
-            "preco_num": 2770,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-lenovo-thinkpad-e14-i5-10th-intel-uhd-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO DELL VOSTRO 3501 - I5 10TH - INTEL UHD - 16GB RAM - 240GB SSD - TELA 15.6 HD",
-            "categoria": "notebooks",
-            "preco_pix": "2.750,00",
-            "preco_num": 2750,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-vostro-3501-i5-10th-intel-uhd-16gb-ram-240gb-ssd-tela-156-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO LENOVO THINKPAD E14 GEN 2 - RYZEN 3 4300U - RADEON GRAPHICS - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
-            "categoria": "notebooks",
-            "preco_pix": "2.690,00",
-            "preco_num": 2690,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-lenovo-thinkpad-e14-gen-2-ryzen-3-4300u-radeon-graphics-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO DELL VOSTRO 14 5481 - I5 8TH - GEFORCE MX130 2GB - 12GB RAM - 256GB SSD NVME - TELA 14 HD",
-            "categoria": "notebooks",
-            "preco_pix": "2.650,00",
-            "preco_num": 2650,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-vostro-14-5481-i5-8th-geforce-mx130-2gb-12gb-ram-256gb-ssd-nvme-tela-14-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO HP PROBOOK 440 G3 - I7 6TH - 8GB RAM - 240GB SSD SATA - TELA 14 HD",
-            "categoria": "notebooks",
-            "preco_pix": "2.620,00",
-            "preco_num": 2620,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-hp-probook-440-g3-i7-6th-8gb-ram-240gb-ssd-sata-tela-14-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO LENOVO IDEAPAD BS145-15IIL - I5 10TH - INTEL UHD - 8GB RAM - 256GB SSD NVME - TELA 15.6 HD",
-            "categoria": "notebooks",
-            "preco_pix": "2.590,00",
-            "preco_num": 2590,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-lenovo-ideapad-bs145-15iil-i5-10th-intel-uhd-8gb-ram-256gb-ssd-nvme-tela-156-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO ACER ASPIRE 5 A515-54 - I5 10TH - INTEL UHD - 8GB RAM - 256GB SSD NVME - TELA 15.6 FHD",
-            "categoria": "notebooks",
-            "preco_pix": "2.570,00",
-            "preco_num": 2570,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-aspire-5-a515-54-i5-10th-intel-uhd-8gb-ram-256gb-ssd-nvme-tela-156-fhd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 3400 - I5 8TH - INTEL UHD 620 - 8GB RAM - 240GB SSD SATA - TELA 14 HD",
-            "categoria": "notebooks",
-            "preco_pix": "2.490,00",
-            "preco_num": 2490,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-3400-i5-8th-intel-uhd-620-8gb-ram-240gb-ssd-sata-tela-14-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 14 5468 - I5 7TH - INTEL HD 620 - 8GB RAM - 240GB SSD SATA - TELA 14 HD",
-            "categoria": "notebooks",
-            "preco_pix": "2.390,00",
-            "preco_num": 2390,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-14-5468-i5-7th-intel-hd-620-8gb-ram-240gb-ssd-sata-tela-14-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 14 5468 - I5 7TH - INTEL HD 620 - 8GB RAM - 120GB SSD - TELA 14 HD",
-            "categoria": "notebooks",
-            "preco_pix": "2.290,00",
-            "preco_num": 2290,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-14-5468-i5-7th-intel-hd-620-8gb-ram-120gb-ssd-tela-14-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 3470 - I5 6TH - INTEL HD 520 - 8GB RAM - 240GB SSD - TELA 14 HD",
-            "categoria": "notebooks",
-            "preco_pix": "1.999,00",
-            "preco_num": 1999,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-3470-i5-6th-intel-hd-520-8gb-ram-240gb-ssd-tela-14-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 15 3567 - I3 7TH - INTEL HD 620 - 8GB RAM - 240GB SSD - TELA 15.6 HD",
-            "categoria": "notebooks",
-            "preco_pix": "1.790,00",
-            "preco_num": 1790,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-15-3567-i3-7th-intel-hd-620-8gb-ram-240gb-ssd-tela-156-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO ASUS VIVOBOOK E410M - CELERON N4020 - 4GB RAM - 128GB SSD SATA - TELA 14 HD",
-            "categoria": "notebooks",
-            "preco_pix": "1.680,00",
-            "preco_num": 1680,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-asus-vivobook-e410m-celeron-n4020-4gb-ram-128gb-ssd-sata-tela-14-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO ACER ASPIRE 3 A315-33 - CELERON N3060 - INTEL HD 400 - 8GB RAM - 480GB SSD - TELA 15.6 HD",
-            "categoria": "notebooks",
-            "preco_pix": "1.650,00",
-            "preco_num": 1650,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-aspire-3-a315-33-celeron-n3060-intel-hd-400-8gb-ram-480gb-ssd-tela-156-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO ASUS VIVOBOOK 15 X515KA - CELERON N4500 - INTEL UHD - 8GB RAM - 256GB SSD NVME - TELA 15.6 HD",
-            "categoria": "notebooks",
-            "preco_pix": "1.490,00",
-            "preco_num": 1490,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-asus-vivobook-15-x515ka-celeron-n4500-intel-uhd-8gb-ram-256gb-ssd-nvme-tela-156-hd"
-        },
-        {
             "nome": "DESKTOP SEMINOVO DELL OPTIPLEX 3020 MICRO - I5 4TH - INTEL HD 4600 - 8GB RAM - 128GB SSD SATA",
             "categoria": "computadores",
             "preco_pix": "1.490,00",
@@ -307,78 +91,6 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-dell-optiplex-3020-micro-i5-4th-intel-hd-4600-8gb-ram-128gb-ssd-sata"
-        },
-        {
-            "nome": "MONITOR VXPRO 21 – 21.5” LED FULL HD – HDMI VGA – BIVOLT",
-            "categoria": "monitores",
-            "preco_pix": "390,00",
-            "preco_num": 390,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/monitor-vxpro-21-215-led-full-hd-hdmi-vga-bivolt"
-        },
-        {
-            "nome": "TECLADO GAMER 60% RETROILUMINADO LUZ RAINBOW RGB",
-            "categoria": "mouse_e_teclados",
-            "preco_pix": "269,90",
-            "preco_num": 269.9,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/teclado-gamer-60-retroiluminado-luz-rainbow-rgb"
-        },
-        {
-            "nome": "TECLADO GAMER MECÂNICO ROYALE FLAKES POWER FLKTM001 - ELG",
-            "categoria": "mouse_e_teclados",
-            "preco_pix": "229,90",
-            "preco_num": 229.9,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/teclado-gamer-mecanico-royale-flakes-power-flktm001-elg"
-        },
-        {
-            "nome": "TECLADO MECANICO GAMER RISE MODE GM1 BLACK, RGB, SWITCH OUTEMU BLUE - RM-TCM-GM1-BBLUE",
-            "categoria": "mouse_e_teclados",
-            "preco_pix": "219,00",
-            "preco_num": 219,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/teclado-mecanico-gamer-rise-mode-gm1-black-rgb-switch-outemu-blue-rm-tcm-gm1-bblue"
-        },
-        {
-            "nome": "MOUSE GAMER LOGITECH G102 LIGHTSYNC DE 6 BOTÕES RGB PRETO",
-            "categoria": "mouse_e_teclados",
-            "preco_pix": "139,90",
-            "preco_num": 139.9,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/mouse-gamer-logitech-g102-lightsync-de-6-botoes-rgb-preto"
-        },
-        {
-            "nome": "TECLADO + MOUSE WIRELESS K-W10BK PRETO - C3",
-            "categoria": "mouse_e_teclados",
-            "preco_pix": "99,90",
-            "preco_num": 99.9,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/teclado-mouse-wireless-k-w10bk-preto-c3"
-        },
-        {
-            "nome": "KIT TECLADO SEM FIO COM MOUSE BPC 5271/17 BRAZIL PC",
-            "categoria": "mouse_e_teclados",
-            "preco_pix": "85,00",
-            "preco_num": 85,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/kit-teclado-sem-fio-com-mouse-bpc-527117-brazil-pc"
-        },
-        {
-            "nome": "TECLADO RISE MODE OFFICE COM TECLADO NUMÉRICO - BLACK",
-            "categoria": "mouse_e_teclados",
-            "preco_pix": "34,99",
-            "preco_num": 34.99,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/teclado-rise-mode-office-com-teclado-numerico-black"
         },
         {
             "nome": "NOTEBOOK SEMINOVO ACER ASPIRE ES1-533 - CELERON N3450 - 8GB RAM - 128GB SSD SATA - TELA 15.6 HD",
@@ -1378,60 +1090,6 @@
             "parcela_12x": null,
             "esgotado": true,
             "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-lenovo-thinkcentre-m900-i5-6th-8gb-ram-126gb-ssd-nvme-1tb-hd"
-        },
-        {
-            "nome": "MONITOR LED 21.5 HDMI/VGA/VESA 75HZ PRETO - BLUECASE",
-            "categoria": "monitores",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/monitor-led-215-hdmivgavesa-75hz-preto-bluecase"
-        },
-        {
-            "nome": "MONITOR VST 23, 23 POL, FHD, 5MS, 60HZ, HDMI/VGA, VST-VST23-BL01",
-            "categoria": "monitores",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/monitor-vst-23-23-pol-fhd-5ms-60hz-hdmivga-vst-vst23-bl01"
-        },
-        {
-            "nome": "TECLADO GAMER EVOLUT FAY EG211 ILUMINADO LUZ RAINBOW RGB",
-            "categoria": "mouse_e_teclados",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/teclado-gamer-evolut-fay-eg211-iluminado-luz-rainbow-rgb"
-        },
-        {
-            "nome": "MOUSE GAMER REDRAGON COBRA, CHROMA RGB, 10000DPI, 7 BOTOES",
-            "categoria": "mouse_e_teclados",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/mouse-gamer-redragon-cobra-chroma-rgb-10000dpi-7-botoes"
-        },
-        {
-            "nome": "KIT GAMER EVOLUT 4X1 EG-54 - TECLADO ABNT2 LED RAINBOW - MOUSE USB 1600DPI - HEADSET P2 - MOUSEPAD SPEED 250X210X2 MM",
-            "categoria": "mouse_e_teclados",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/kit-gamer-evolut-4x1-eg-54-teclado-abnt2-led-rainbow-mouse-usb-1600dpi-headset-p2-mousepad-speed-250x210x2-mm"
-        },
-        {
-            "nome": "TECLADO E MOUSE SEM FIO DELL KM3322W, USB, ABNT2, PRETO - 580-BBBB",
-            "categoria": "mouse_e_teclados",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/teclado-e-mouse-sem-fio-dell-km3322w-usb-abnt2-preto-580-bbbb"
         }
     ]
 }
