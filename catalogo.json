@@ -1,9 +1,9 @@
 {
-    "atualizado_em": "2026-12-17T11:00:13-03:00",
-    "atualizado_br": "17/12/2026 11:00:13",
+    "atualizado_em": "2026-12-17T11:30:12-03:00",
+    "atualizado_br": "17/12/2026 11:30:12",
     "origem": "site",
-    "total": 150,
-    "disponiveis": 35,
+    "total": 153,
+    "disponiveis": 38,
     "esgotados": 115,
     "paginas_lidas": [
         {
@@ -117,7 +117,7 @@
             "preco_num": 3000,
             "parcela_12x": null,
             "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-1"
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
@@ -135,7 +135,7 @@
             "preco_num": 3000,
             "parcela_12x": null,
             "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-1"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL VOSTRO 15 3510 - I5 10TH - INTEL UHD - 16GB RAM - 256GB SSD NVME - TELA 15.6 FHD",
@@ -273,6 +273,24 @@
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-14-5468-i5-7th-intel-hd-620-8gb-ram-120gb-ssd-tela-14-hd"
         },
         {
+            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 3470 - I5 6TH - INTEL HD 520 - 8GB RAM - 240GB SSD - TELA 14 HD",
+            "categoria": "notebooks",
+            "preco_pix": "1.999,00",
+            "preco_num": 1999,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-3470-i5-6th-intel-hd-520-8gb-ram-240gb-ssd-tela-14-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 15 3567 - I3 7TH - INTEL HD 620 - 8GB RAM - 240GB SSD - TELA 15.6 HD",
+            "categoria": "notebooks",
+            "preco_pix": "1.790,00",
+            "preco_num": 1790,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-15-3567-i3-7th-intel-hd-620-8gb-ram-240gb-ssd-tela-156-hd"
+        },
+        {
             "nome": "NOTEBOOK SEMINOVO ASUS VIVOBOOK E410M - CELERON N4020 - 4GB RAM - 128GB SSD SATA - TELA 14 HD",
             "categoria": "notebooks",
             "preco_pix": "1.680,00",
@@ -280,6 +298,15 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-asus-vivobook-e410m-celeron-n4020-4gb-ram-128gb-ssd-sata-tela-14-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO ACER ASPIRE 3 A315-33 - CELERON N3060 - INTEL HD 400 - 8GB RAM - 480GB SSD - TELA 15.6 HD",
+            "categoria": "notebooks",
+            "preco_pix": "1.650,00",
+            "preco_num": 1650,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-aspire-3-a315-33-celeron-n3060-intel-hd-400-8gb-ram-480gb-ssd-tela-156-hd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO ASUS VIVOBOOK 15 X515KA - CELERON N4500 - INTEL UHD - 8GB RAM - 256GB SSD NVME - TELA 15.6 HD",
