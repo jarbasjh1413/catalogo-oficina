@@ -1,10 +1,10 @@
 {
-    "atualizado_em": "2026-12-18T11:00:15-03:00",
-    "atualizado_br": "18/12/2026 11:00:15",
+    "atualizado_em": "2026-12-18T11:30:14-03:00",
+    "atualizado_br": "18/12/2026 11:30:14",
     "origem": "site",
     "total": 153,
-    "disponiveis": 37,
-    "esgotados": 116,
+    "disponiveis": 36,
+    "esgotados": 117,
     "paginas_lidas": [
         {
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=1",
@@ -66,15 +66,6 @@
             "link": "https://www.oficinainformaticars.com.br/notebook-gamer-seminovo-lenovo-ideapad-gaming-3-15ihu6-i5-11th-gtx-1650-4gb-16gb-ram-512gb-ssd-nvme-tela-156"
         },
         {
-            "nome": "NOTEBOOK GAMER SEMINOVO LENOVO IDEAPAD GAMING 3 15IMH05 - I7 10TH - GTX 1650 4GB - 16GB RAM - 512GB SSD NVME - TELA 15.6",
-            "categoria": "notebooks",
-            "preco_pix": "4.890,00",
-            "preco_num": 4890,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-gamer-seminovo-lenovo-ideapad-gaming-3-15imh05-i7-10th-gtx-1650-4gb-16gb-ram-512gb-ssd-nvme-tela-156"
-        },
-        {
             "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 15 3530 - I5 13TH - INTEL IRIS XE - 32GB RAM - 512GB SSD NVME - TELA 15.6 FHD 120HZ",
             "categoria": "notebooks",
             "preco_pix": "4.290,00",
@@ -126,7 +117,7 @@
             "preco_num": 3000,
             "parcela_12x": null,
             "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-1"
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - INTEL UHD 620 - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
@@ -135,7 +126,7 @@
             "preco_num": 3000,
             "parcela_12x": null,
             "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-1"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL VOSTRO 15 3510 - I5 10TH - INTEL UHD - 16GB RAM - 256GB SSD NVME - TELA 15.6 FHD",
@@ -973,6 +964,15 @@
             "parcela_12x": null,
             "esgotado": true,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-samsung-550xda-celeron-6th-8gb-ram-128gb-ssd-nvme-500gb-hd-tela-156-fhd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO ACER TRAVELMATE - CELERON N3450 - 4GB RAM - 31GB EMMC - TELA 13.3 FHD TOUCHSCREEN",
+            "categoria": "notebooks",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-travelmate-celeron-n3450-4gb-ram-31gb-emmc-tela-133-fhd-touchscreen"
         },
         {
             "nome": "MONITOR FMAXX MW21V – 21,5″ LED IPS FULL HD – 60/75 Hz – HDMI e VGA – Bivolt",
