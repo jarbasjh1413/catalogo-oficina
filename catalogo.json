@@ -1,16 +1,16 @@
 {
-    "atualizado_em": "2026-12-17T22:01:12-03:00",
-    "atualizado_br": "17/12/2026 22:01:12",
+    "atualizado_em": "2026-12-17T23:00:16-03:00",
+    "atualizado_br": "17/12/2026 23:00:16",
     "origem": "site",
-    "total": 111,
-    "disponiveis": 12,
-    "esgotados": 99,
+    "total": 153,
+    "disponiveis": 37,
+    "esgotados": 116,
     "paginas_lidas": [
         {
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=1",
-            "http": 0,
-            "erro": "Operation timed out after 30001 milliseconds with 0 bytes received",
-            "encontrados": 0
+            "http": 200,
+            "erro": "",
+            "encontrados": 24
         },
         {
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=2",
@@ -32,9 +32,9 @@
         },
         {
             "url": "https://www.oficinainformaticars.com.br/computadores?page=1",
-            "http": 0,
-            "erro": "Operation timed out after 30001 milliseconds with 0 bytes received",
-            "encontrados": 0
+            "http": 200,
+            "erro": "",
+            "encontrados": 22
         },
         {
             "url": "https://www.oficinainformaticars.com.br/computadores?page=2",
@@ -91,6 +91,231 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-asus-vivobook-15-x513-i7-11th-intel-iris-xe-16gb-ram-512gb-ssd-nvme-tela-156-fhd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 3410 - I7 10TH - 16GB RAM - 240GB SSD SATA - TELA 14 HD",
+            "categoria": "notebooks",
+            "preco_pix": "3.820,00",
+            "preco_num": 3820,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-3410-i7-10th-16gb-ram-240gb-ssd-sata-tela-14-hd"
+        },
+        {
+            "nome": "NOTEBOOK DELL XPS 13 9300 - I7 10TH - IRIS PLUS - 16GB RAM - 256GB SSD M.2 SATA - TELA 13.3 FHD",
+            "categoria": "notebooks",
+            "preco_pix": "3.799,00",
+            "preco_num": 3799,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-dell-xps-13-9300-i7-10th-iris-plus-16gb-ram-256gb-ssd-m2-sata-tela-133-fhd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO SAMSUNG GALAXY BOOK S - I5 L16G7 - INTEL UHD - 8GB RAM - 256GB SSD - TELA 13.3 FHD TOUCH",
+            "categoria": "notebooks",
+            "preco_pix": "3.290,00",
+            "preco_num": 3290,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-samsung-galaxy-book-s-i5-l16g7-intel-uhd-8gb-ram-256gb-ssd-tela-133-fhd-touch"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - INTEL UHD 620 - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
+            "categoria": "notebooks",
+            "preco_pix": "3.000,00",
+            "preco_num": 3000,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - INTEL UHD 620 - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
+            "categoria": "notebooks",
+            "preco_pix": "3.000,00",
+            "preco_num": 3000,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-1"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL VOSTRO 15 3510 - I5 10TH - INTEL UHD - 16GB RAM - 256GB SSD NVME - TELA 15.6 FHD",
+            "categoria": "notebooks",
+            "preco_pix": "2.999,00",
+            "preco_num": 2999,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-vostro-15-3510-i5-10th-intel-uhd-16gb-ram-256gb-ssd-nvme-tela-156-fhd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL VOSTRO 3401 - I5 10TH - 16GB RAM - 256GB SSD NVME - TELA 14 HD",
+            "categoria": "notebooks",
+            "preco_pix": "2.990,00",
+            "preco_num": 2990,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-vostro-3401-i5-10th-16gb-ram-256gb-ssd-nvme-tela-14-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - INTEL UHD 620 - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
+            "categoria": "notebooks",
+            "preco_pix": "2.799,00",
+            "preco_num": 2799,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-2"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO HP 240 G8 - I5 10TH - INTEL UHD - 8GB RAM - 256GB SSD NVME - TELA 14 HD",
+            "categoria": "notebooks",
+            "preco_pix": "2.790,00",
+            "preco_num": 2790,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-hp-240-g8-i5-10th-intel-uhd-8gb-ram-256gb-ssd-nvme-tela-14-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO LENOVO THINKPAD E14 - I5 10TH - INTEL UHD - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
+            "categoria": "notebooks",
+            "preco_pix": "2.770,00",
+            "preco_num": 2770,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-lenovo-thinkpad-e14-i5-10th-intel-uhd-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL VOSTRO 3501 - I5 10TH - INTEL UHD - 16GB RAM - 240GB SSD - TELA 15.6 HD",
+            "categoria": "notebooks",
+            "preco_pix": "2.750,00",
+            "preco_num": 2750,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-vostro-3501-i5-10th-intel-uhd-16gb-ram-240gb-ssd-tela-156-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO LENOVO THINKPAD E14 GEN 2 - RYZEN 3 4300U - RADEON GRAPHICS - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
+            "categoria": "notebooks",
+            "preco_pix": "2.690,00",
+            "preco_num": 2690,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-lenovo-thinkpad-e14-gen-2-ryzen-3-4300u-radeon-graphics-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL VOSTRO 14 5481 - I5 8TH - GEFORCE MX130 2GB - 12GB RAM - 256GB SSD NVME - TELA 14 HD",
+            "categoria": "notebooks",
+            "preco_pix": "2.650,00",
+            "preco_num": 2650,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-vostro-14-5481-i5-8th-geforce-mx130-2gb-12gb-ram-256gb-ssd-nvme-tela-14-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO HP PROBOOK 440 G3 - I7 6TH - 8GB RAM - 240GB SSD SATA - TELA 14 HD",
+            "categoria": "notebooks",
+            "preco_pix": "2.620,00",
+            "preco_num": 2620,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-hp-probook-440-g3-i7-6th-8gb-ram-240gb-ssd-sata-tela-14-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO LENOVO IDEAPAD BS145-15IIL - I5 10TH - INTEL UHD - 8GB RAM - 256GB SSD NVME - TELA 15.6 HD",
+            "categoria": "notebooks",
+            "preco_pix": "2.590,00",
+            "preco_num": 2590,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-lenovo-ideapad-bs145-15iil-i5-10th-intel-uhd-8gb-ram-256gb-ssd-nvme-tela-156-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO ACER ASPIRE 5 A515-54 - I5 10TH - INTEL UHD - 8GB RAM - 256GB SSD NVME - TELA 15.6 FHD",
+            "categoria": "notebooks",
+            "preco_pix": "2.570,00",
+            "preco_num": 2570,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-aspire-5-a515-54-i5-10th-intel-uhd-8gb-ram-256gb-ssd-nvme-tela-156-fhd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 3400 - I5 8TH - INTEL UHD 620 - 8GB RAM - 240GB SSD SATA - TELA 14 HD",
+            "categoria": "notebooks",
+            "preco_pix": "2.490,00",
+            "preco_num": 2490,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-3400-i5-8th-intel-uhd-620-8gb-ram-240gb-ssd-sata-tela-14-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 14 5468 - I5 7TH - INTEL HD 620 - 8GB RAM - 240GB SSD SATA - TELA 14 HD",
+            "categoria": "notebooks",
+            "preco_pix": "2.390,00",
+            "preco_num": 2390,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-14-5468-i5-7th-intel-hd-620-8gb-ram-240gb-ssd-sata-tela-14-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 14 5468 - I5 7TH - INTEL HD 620 - 8GB RAM - 120GB SSD - TELA 14 HD",
+            "categoria": "notebooks",
+            "preco_pix": "2.290,00",
+            "preco_num": 2290,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-14-5468-i5-7th-intel-hd-620-8gb-ram-120gb-ssd-tela-14-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 3470 - I5 6TH - INTEL HD 520 - 8GB RAM - 240GB SSD - TELA 14 HD",
+            "categoria": "notebooks",
+            "preco_pix": "1.999,00",
+            "preco_num": 1999,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-3470-i5-6th-intel-hd-520-8gb-ram-240gb-ssd-tela-14-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 15 3567 - I3 7TH - INTEL HD 620 - 8GB RAM - 240GB SSD - TELA 15.6 HD",
+            "categoria": "notebooks",
+            "preco_pix": "1.790,00",
+            "preco_num": 1790,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-inspiron-15-3567-i3-7th-intel-hd-620-8gb-ram-240gb-ssd-tela-156-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO ASUS VIVOBOOK E410M - CELERON N4020 - 4GB RAM - 128GB SSD SATA - TELA 14 HD",
+            "categoria": "notebooks",
+            "preco_pix": "1.680,00",
+            "preco_num": 1680,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-asus-vivobook-e410m-celeron-n4020-4gb-ram-128gb-ssd-sata-tela-14-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO ACER ASPIRE 3 A315-33 - CELERON N3060 - INTEL HD 400 - 8GB RAM - 480GB SSD - TELA 15.6 HD",
+            "categoria": "notebooks",
+            "preco_pix": "1.650,00",
+            "preco_num": 1650,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-aspire-3-a315-33-celeron-n3060-intel-hd-400-8gb-ram-480gb-ssd-tela-156-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO ASUS VIVOBOOK 15 X515KA - CELERON N4500 - INTEL UHD - 8GB RAM - 256GB SSD NVME - TELA 15.6 HD",
+            "categoria": "notebooks",
+            "preco_pix": "1.490,00",
+            "preco_num": 1490,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-asus-vivobook-15-x515ka-celeron-n4500-intel-uhd-8gb-ram-256gb-ssd-nvme-tela-156-hd"
+        },
+        {
+            "nome": "DESKTOP SEMINOVO DELL OPTIPLEX 3020 MICRO - I5 4TH - INTEL HD 4600 - 8GB RAM - 128GB SSD SATA",
+            "categoria": "computadores",
+            "preco_pix": "1.490,00",
+            "preco_num": 1490,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-dell-optiplex-3020-micro-i5-4th-intel-hd-4600-8gb-ram-128gb-ssd-sata"
         },
         {
             "nome": "MONITOR VXPRO 21 – 21.5” LED FULL HD – HDMI VGA – BIVOLT",
@@ -750,6 +975,195 @@
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-samsung-550xda-celeron-6th-8gb-ram-128gb-ssd-nvme-500gb-hd-tela-156-fhd"
         },
         {
+            "nome": "MONITOR FMAXX MW21V – 21,5″ LED IPS FULL HD – 60/75 Hz – HDMI e VGA – Bivolt",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/monitor-fmaxx-mw21v-215-led-ips-full-hd-6075-hz-hdmi-e-vga-bivolt"
+        },
+        {
+            "nome": "MONITOR ACER 21,4 100HZ - MK221Q",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/monitor-acer-214-100hz-mk221q"
+        },
+        {
+            "nome": "MONITOR LED 23 BRAZIL PC 23WR-75 - FULL HD, 75HZ, 5MS - HDMI/VGA - PRETO",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/monitor-led-23-brazil-pc-23wr-75-full-hd-75hz-5ms-hdmivga-preto"
+        },
+        {
+            "nome": "MONITOR LED 23.8 HDMI/VGA/VESA 75HZ PRETO BM24 - BLUECASE",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/monitor-led-238-hdmivgavesa-75hz-preto-bm24-bluecase"
+        },
+        {
+            "nome": "DESKTOP SEMINOVO LENOVO THINKCENTRE M93 TINY - I3 4TH - INTEL HD 4400 - 8GB RAM - 128GB SSD SATA",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-lenovo-thinkcentre-m93-tiny-i3-4th-intel-hd-4400-8gb-ram-128gb-ssd-sata-1"
+        },
+        {
+            "nome": "DESKTOP SEMINOVO DATEN DC2BU - I3 7ª GEN - 8GB RAM - 120GB SSD SATA",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-daten-dc2bu-i3-7a-gen-8gb-ram-120gb-ssd-sata"
+        },
+        {
+            "nome": "COMPUTADOR - INTEL I3 2120U - 8GB RAM - SSD 240GB - 200W FONTE",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/computador-intel-i3-2120u-8gb-ram-ssd-240gb-200w-fonte"
+        },
+        {
+            "nome": "COMPUTADOR SEMINOVO POSITIVO MASTER D490 - I5 4TH - 8GB RAM - 120GB SSD SATA + 500GB HD",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/computador-seminovo-positivo-master-d490-i5-4th-8gb-ram-120gb-ssd-sata-500gb-hd"
+        },
+        {
+            "nome": "DESKTOP SEMINOVO DELL INSPIRON 20 3052 – CELERON N3150 – 8GB RAM – 120GB SSD SATA – TELA 20″ HD",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-dell-inspiron-20-3052-celeron-n3150-8gb-ram-120gb-ssd-sata-tela-20-hd"
+        },
+        {
+            "nome": "COMPUTADOR LENOVO DESKTOP V530S-07ICR - INTEL I3 8100 - 8GB RAM - 128GB SSD",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/computador-lenovo-desktop-v530s-07icr-intel-i3-8100-8gb-ram-128gb-ssd"
+        },
+        {
+            "nome": "DESKTOP SEMINOVO DELL OPTIPLEX 7010 - I5 3TH - 12GB RAM - 128GB SSD SATA + 500GB HD",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-dell-optiplex-7010-i5-3th-12gb-ram-128gb-ssd-sata-500gb-hd"
+        },
+        {
+            "nome": "COMPUTADOR SEMINOVO - INTEL I7 2TH - 8GB RAM - SSD 240GB SATA",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/computador-seminovo-intel-i7-2th-8gb-ram-ssd-240gb-sata"
+        },
+        {
+            "nome": "DESKTOP SEMINOVO DELL OPTIPLEX 3070 - I3 8TH - 8GB RAM - 120GB SSD SATA",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-dell-optiplex-3070-i3-8th-8gb-ram-120gb-ssd-sata"
+        },
+        {
+            "nome": "PC SEMINOVO OFICINA INFORMÁTICA - INTEL CORE I5 3470 - 16GB RAM - 120GB SSD SATA - FONTE 200W",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/pc-seminovo-oficina-informatica-intel-core-i5-3470-16gb-ram-120gb-ssd-sata-fonte-200w"
+        },
+        {
+            "nome": "DESKTOP SEMINOVO LENOVO THINKCENTRE M93 TINY - I3 4TH - INTEL HD 4400 - 8GB RAM - 128GB SSD SATA",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-lenovo-thinkcentre-m93-tiny-i3-4th-intel-hd-4400-8gb-ram-128gb-ssd-sata"
+        },
+        {
+            "nome": "DESKTOP SEMINOVO DELL OPTIPLEX 3440 – I5 6TH – 8GB RAM – 240GB SSD SATA",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-dell-optiplex-3440-i5-6th-8gb-ram-240gb-ssd-sata"
+        },
+        {
+            "nome": "DESKTOP SEMINOVO DELL OPTIPLEX 3440 – I5 6TH – 8GB RAM – 240GB SSD SATA",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-dell-optiplex-3440-i5-6th-8gb-ram-240gb-ssd-sata-1"
+        },
+        {
+            "nome": "DESKTOP SEMINOVO DELL OPTIPLEX 3040 – I5 6TH – 8GB RAM – 240GB SSD SATA",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-dell-optiplex-3040-i5-6th-8gb-ram-240gb-ssd-sata-1"
+        },
+        {
+            "nome": "DESKTOP SEMINOVO DELL OPTIPLEX 3440 – I5 6TH – 8GB RAM – 240GB SSD SATA",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-dell-optiplex-3440-i5-6th-8gb-ram-240gb-ssd-sata-3"
+        },
+        {
+            "nome": "DESKTOP HP PRODESK 405 G6 - RZ3 PRO 4TH - RADEON - 8GB RAM - 256GB SSD NVME",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/desktop-hp-prodesk-405-g6-rz3-pro-4th-radeon-8gb-ram-256gb-ssd-nvme"
+        },
+        {
+            "nome": "COMPUTADOR - INTEL I5 3TH - 8GB RAM - SSD 240GB",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/computador-intel-i5-3th-8gb-ram-ssd-240gb"
+        },
+        {
             "nome": "COMPUTADOR - INTEL I5 3470s - 8GB RAM - SSD 240GB - 200W FONTE",
             "categoria": "computadores",
             "preco_pix": null,
@@ -975,15 +1389,6 @@
             "link": "https://www.oficinainformaticars.com.br/monitor-led-215-hdmivgavesa-75hz-preto-bluecase"
         },
         {
-            "nome": "MONITOR FMAXX MW21V – 21,5″ LED IPS FULL HD – 60/75 Hz – HDMI e VGA – Bivolt",
-            "categoria": "monitores",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/monitor-fmaxx-mw21v-215-led-ips-full-hd-6075-hz-hdmi-e-vga-bivolt"
-        },
-        {
             "nome": "MONITOR VST 23, 23 POL, FHD, 5MS, 60HZ, HDMI/VGA, VST-VST23-BL01",
             "categoria": "monitores",
             "preco_pix": null,
@@ -991,33 +1396,6 @@
             "parcela_12x": null,
             "esgotado": true,
             "link": "https://www.oficinainformaticars.com.br/monitor-vst-23-23-pol-fhd-5ms-60hz-hdmivga-vst-vst23-bl01"
-        },
-        {
-            "nome": "MONITOR ACER 21,4 100HZ - MK221Q",
-            "categoria": "monitores",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/monitor-acer-214-100hz-mk221q"
-        },
-        {
-            "nome": "MONITOR LED 23 BRAZIL PC 23WR-75 - FULL HD, 75HZ, 5MS - HDMI/VGA - PRETO",
-            "categoria": "monitores",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/monitor-led-23-brazil-pc-23wr-75-full-hd-75hz-5ms-hdmivga-preto"
-        },
-        {
-            "nome": "MONITOR LED 23.8 HDMI/VGA/VESA 75HZ PRETO BM24 - BLUECASE",
-            "categoria": "monitores",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/monitor-led-238-hdmivgavesa-75hz-preto-bm24-bluecase"
         },
         {
             "nome": "TECLADO GAMER EVOLUT FAY EG211 ILUMINADO LUZ RAINBOW RGB",
