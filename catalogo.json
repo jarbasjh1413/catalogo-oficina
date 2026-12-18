@@ -1,10 +1,10 @@
 {
-    "atualizado_em": "2026-12-17T23:00:16-03:00",
-    "atualizado_br": "17/12/2026 23:00:16",
+    "atualizado_em": "2026-12-17T23:30:44-03:00",
+    "atualizado_br": "17/12/2026 23:30:44",
     "origem": "site",
-    "total": 153,
-    "disponiveis": 37,
-    "esgotados": 116,
+    "total": 150,
+    "disponiveis": 36,
+    "esgotados": 114,
     "paginas_lidas": [
         {
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=1",
@@ -44,9 +44,9 @@
         },
         {
             "url": "https://www.oficinainformaticars.com.br/monitor",
-            "http": 200,
-            "erro": "",
-            "encontrados": 7
+            "http": 0,
+            "erro": "Operation timed out after 30001 milliseconds with 0 bytes received",
+            "encontrados": 0
         },
         {
             "url": "https://www.oficinainformaticars.com.br/mouse-e-teclados",
@@ -126,7 +126,7 @@
             "preco_num": 3000,
             "parcela_12x": null,
             "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-1"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - INTEL UHD 620 - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
@@ -135,7 +135,7 @@
             "preco_num": 3000,
             "parcela_12x": null,
             "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-1"
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL VOSTRO 15 3510 - I5 10TH - INTEL UHD - 16GB RAM - 256GB SSD NVME - TELA 15.6 FHD",
@@ -316,15 +316,6 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-dell-optiplex-3020-micro-i5-4th-intel-hd-4600-8gb-ram-128gb-ssd-sata"
-        },
-        {
-            "nome": "MONITOR VXPRO 21 – 21.5” LED FULL HD – HDMI VGA – BIVOLT",
-            "categoria": "monitores",
-            "preco_pix": "390,00",
-            "preco_num": 390,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/monitor-vxpro-21-215-led-full-hd-hdmi-vga-bivolt"
         },
         {
             "nome": "TECLADO GAMER 60% RETROILUMINADO LUZ RAINBOW RGB",
@@ -1101,15 +1092,6 @@
             "link": "https://www.oficinainformaticars.com.br/pc-seminovo-oficina-informatica-intel-core-i5-3470-16gb-ram-120gb-ssd-sata-fonte-200w"
         },
         {
-            "nome": "DESKTOP SEMINOVO LENOVO THINKCENTRE M93 TINY - I3 4TH - INTEL HD 4400 - 8GB RAM - 128GB SSD SATA",
-            "categoria": "computadores",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-lenovo-thinkcentre-m93-tiny-i3-4th-intel-hd-4400-8gb-ram-128gb-ssd-sata"
-        },
-        {
             "nome": "DESKTOP SEMINOVO DELL OPTIPLEX 3440 – I5 6TH – 8GB RAM – 240GB SSD SATA",
             "categoria": "computadores",
             "preco_pix": null,
@@ -1144,6 +1126,15 @@
             "parcela_12x": null,
             "esgotado": true,
             "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-dell-optiplex-3440-i5-6th-8gb-ram-240gb-ssd-sata-3"
+        },
+        {
+            "nome": "DESKTOP SEMINOVO LENOVO THINKCENTRE M93 TINY - I3 4TH - INTEL HD 4400 - 8GB RAM - 128GB SSD SATA",
+            "categoria": "computadores",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-lenovo-thinkcentre-m93-tiny-i3-4th-intel-hd-4400-8gb-ram-128gb-ssd-sata"
         },
         {
             "nome": "DESKTOP HP PRODESK 405 G6 - RZ3 PRO 4TH - RADEON - 8GB RAM - 256GB SSD NVME",
@@ -1378,24 +1369,6 @@
             "parcela_12x": null,
             "esgotado": true,
             "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-lenovo-thinkcentre-m900-i5-6th-8gb-ram-126gb-ssd-nvme-1tb-hd"
-        },
-        {
-            "nome": "MONITOR LED 21.5 HDMI/VGA/VESA 75HZ PRETO - BLUECASE",
-            "categoria": "monitores",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/monitor-led-215-hdmivgavesa-75hz-preto-bluecase"
-        },
-        {
-            "nome": "MONITOR VST 23, 23 POL, FHD, 5MS, 60HZ, HDMI/VGA, VST-VST23-BL01",
-            "categoria": "monitores",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/monitor-vst-23-23-pol-fhd-5ms-60hz-hdmivga-vst-vst23-bl01"
         },
         {
             "nome": "TECLADO GAMER EVOLUT FAY EG211 ILUMINADO LUZ RAINBOW RGB",
