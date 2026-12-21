@@ -1,10 +1,10 @@
 {
-    "atualizado_em": "2026-12-21T14:00:13-03:00",
-    "atualizado_br": "21/12/2026 14:00:13",
+    "atualizado_em": "2026-12-21T14:30:13-03:00",
+    "atualizado_br": "21/12/2026 14:30:13",
     "origem": "site",
     "total": 153,
-    "disponiveis": 34,
-    "esgotados": 119,
+    "disponiveis": 33,
+    "esgotados": 120,
     "paginas_lidas": [
         {
             "url": "https://www.oficinainformaticars.com.br/notebooks?page=1",
@@ -271,15 +271,6 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-asus-vivobook-e410m-celeron-n4020-4gb-ram-128gb-ssd-sata-tela-14-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO ACER ASPIRE 3 A315-33 - CELERON N3060 - INTEL HD 400 - 8GB RAM - 480GB SSD - TELA 15.6 HD",
-            "categoria": "notebooks",
-            "preco_pix": "1.650,00",
-            "preco_num": 1650,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-aspire-3-a315-33-celeron-n3060-intel-hd-400-8gb-ram-480gb-ssd-tela-156-hd"
         },
         {
             "nome": "DESKTOP SEMINOVO DELL OPTIPLEX 3020 MICRO - I5 4TH - INTEL HD 4600 - 8GB RAM - 128GB SSD SATA",
@@ -973,6 +964,15 @@
             "parcela_12x": null,
             "esgotado": true,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-travelmate-spin-b-celeron-n3450-4gb-ram-120gb-ssd-sata-32gb-emmc-tela-116-touch"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO SAMSUNG 350XBE - CELERON - 8GB RAM - 256GB SSD SATA - TELA 15.6″ HD",
+            "categoria": "notebooks",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-samsung-350xbe-celeron-8gb-ram-256gb-ssd-sata-tela-156-hd"
         },
         {
             "nome": "MONITOR FMAXX MW21V – 21,5″ LED IPS FULL HD – 60/75 Hz – HDMI e VGA – Bivolt",
