@@ -1,6 +1,6 @@
 {
-    "atualizado_em": "2026-12-22T17:00:13-03:00",
-    "atualizado_br": "22/12/2026 17:00:13",
+    "atualizado_em": "2026-12-22T17:30:13-03:00",
+    "atualizado_br": "22/12/2026 17:30:13",
     "origem": "site",
     "total": 153,
     "disponiveis": 35,
@@ -126,7 +126,7 @@
             "preco_num": 3000,
             "parcela_12x": null,
             "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-1"
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5410 - I7 10TH - INTEL UHD 620 - 8GB RAM - 256GB SSD NVME - TELA 14 FHD",
@@ -135,7 +135,7 @@
             "preco_num": 3000,
             "parcela_12x": null,
             "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd"
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5410-i7-10th-intel-uhd-620-8gb-ram-256gb-ssd-nvme-tela-14-fhd-1"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL VOSTRO 3401 - I5 10TH - 16GB RAM - 256GB SSD NVME - TELA 14 HD",
@@ -264,15 +264,6 @@
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-3470-i5-6th-intel-hd-520-8gb-ram-240gb-ssd-tela-14-hd"
         },
         {
-            "nome": "NOTEBOOK SEMINOVO HP 250 G8 - I5 10TH - INTEL UHD - 8GB RAM - 256GB SSD NVME - TELA 15.6 HD",
-            "categoria": "notebooks",
-            "preco_pix": "1.990,00",
-            "preco_num": 1990,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-hp-250-g8-i5-10th-intel-uhd-8gb-ram-256gb-ssd-nvme-tela-156-hd-1"
-        },
-        {
             "nome": "NOTEBOOK SEMINOVO LENOVO BS145-15IIL - I5 10TH - INTEL UHD - 8GB RAM - 256GB SSD NVME + 1TB HD - TELA 15.6 HD",
             "categoria": "notebooks",
             "preco_pix": "1.990,00",
@@ -280,6 +271,15 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-lenovo-bs145-15iil-i5-10th-intel-uhd-8gb-ram-256gb-ssd-nvme-1tb-hd-tela-156-hd"
+        },
+        {
+            "nome": "NOTEBOOK SEMINOVO HP 250 G8 - I5 10TH - INTEL UHD - 8GB RAM - 256GB SSD NVME - TELA 15.6 HD",
+            "categoria": "notebooks",
+            "preco_pix": "1.990,00",
+            "preco_num": 1990,
+            "parcela_12x": null,
+            "esgotado": false,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-hp-250-g8-i5-10th-intel-uhd-8gb-ram-256gb-ssd-nvme-tela-156-hd-1"
         },
         {
             "nome": "NOTEBOOK SEMINOVO DELL INSPIRON 15 3567 - I3 7TH - INTEL HD 620 - 8GB RAM - 240GB SSD - TELA 15.6 HD",
