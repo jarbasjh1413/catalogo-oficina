@@ -1,9 +1,9 @@
 {
-    "atualizado_em": "2026-12-28T10:30:14-03:00",
-    "atualizado_br": "28/12/2026 10:30:14",
+    "atualizado_em": "2026-12-28T11:00:20-03:00",
+    "atualizado_br": "28/12/2026 11:00:20",
     "origem": "site",
-    "total": 153,
-    "disponiveis": 34,
+    "total": 152,
+    "disponiveis": 33,
     "esgotados": 119,
     "paginas_lidas": [
         {
@@ -100,15 +100,6 @@
             "parcela_12x": null,
             "esgotado": false,
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-3420-i7-11th-iris-xe-mx450-2gb-16gb-ram-256gb-ssd-nvme-tela-14-hd"
-        },
-        {
-            "nome": "NOTEBOOK SEMINOVO DELL LATITUDE 5420 - I7 11TH - IRIS XE - 16GB RAM - 512GB SSD NVME - TELA 14 FHD",
-            "categoria": "notebooks",
-            "preco_pix": "3.490,00",
-            "preco_num": 3490,
-            "parcela_12x": null,
-            "esgotado": false,
-            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-dell-latitude-5420-i7-11th-iris-xe-16gb-ram-512gb-ssd-nvme-tela-14-fhd"
         },
         {
             "nome": "NOTEBOOK SEMINOVO SAMSUNG GALAXY BOOK S - I5 L16G7 - INTEL UHD - 8GB RAM - 256GB SSD - TELA 13.3 FHD TOUCH",
@@ -957,6 +948,15 @@
             "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-travelmate-celeron-n3450-4gb-ram-31gb-emmc-tela-133-fhd-touchscreen"
         },
         {
+            "nome": "NOTEBOOK SEMINOVO ACER TRAVELMATE - CELERON N3450 - 4GB RAM - 62GB EMMC - TELA 13.3 FHD TOUCH",
+            "categoria": "notebooks",
+            "preco_pix": null,
+            "preco_num": null,
+            "parcela_12x": null,
+            "esgotado": true,
+            "link": "https://www.oficinainformaticars.com.br/notebook-seminovo-acer-travelmate-celeron-n3450-4gb-ram-62gb-emmc-tela-133-fhd-touch"
+        },
+        {
             "nome": "MONITOR FMAXX MW21V – 21,5″ LED IPS FULL HD – 60/75 Hz – HDMI e VGA – Bivolt",
             "categoria": "computadores",
             "preco_pix": null,
@@ -1153,15 +1153,6 @@
             "parcela_12x": null,
             "esgotado": true,
             "link": "https://www.oficinainformaticars.com.br/computador-intel-i5-3470s-8gb-ram-ssd-240gb-200w-fonte"
-        },
-        {
-            "nome": "DESKTOP SEMINOVO DELL OPTIPLEX 3020 MICRO - I5 4TH - INTEL HD 4600 - 8GB RAM - 128GB SSD SATA",
-            "categoria": "computadores",
-            "preco_pix": null,
-            "preco_num": null,
-            "parcela_12x": null,
-            "esgotado": true,
-            "link": "https://www.oficinainformaticars.com.br/desktop-seminovo-dell-optiplex-3020-micro-i5-4th-intel-hd-4600-8gb-ram-128gb-ssd-sata"
         },
         {
             "nome": "DESKTOP SEMINOVO DELL OPTIPLEX 3020M - I5 4TH - 8GB RAM - 240GB SSD SATA",
